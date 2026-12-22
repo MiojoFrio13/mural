@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Painel do Mural</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'">
+<link rel="stylesheet" href="painel.css"></head><body>
+<header><h1>Mural</h1><p id="sit" aria-live="polite"></p>
+<label class="sw"><span id="lt">Ligado</span><input type="checkbox" role="switch" id="ligado" aria-labelledby="lt"><i></i></label></header>
+<main>
+<section class="esq">
+  <figure><i class="fita"></i><div id="vista"><img id="foto" alt="Como o mural está agora" hidden><p id="vazio">Carregando o mural...</p></div></figure>
+  <div class="acoes"><button id="recado" class="pri">Novo recado</button><button id="frente">Trazer para a frente</button></div>
+</section>
+<section class="folha">
+  <h2>Monitor</h2><div id="mons" role="group" aria-label="Escolher monitor"></div>
+  <h2>Google Agenda</h2><p id="ag"></p><div class="lin"><button id="atualizar">Atualizar agora</button><button id="agenda">Configurar</button></div>
+  <h2>Ao ligar o computador</h2><label class="sw lin"><span id="li">Abrir o Mural junto com o Windows</span><input type="checkbox" role="switch" id="inicio" aria-labelledby="li"><i></i></label>
+  <h2>Atalhos</h2><dl><dt>Ctrl+Alt+N</dt><dd>Novo recado</dd><dt>Ctrl+Alt+M</dt><dd>Mural na frente ou no fundo</dd></dl><p id="ata" class="av" hidden></p>
+</section></main>
+<footer><button id="backup">Abrir cópias de segurança</button><span>Fechar esta janela não fecha o mural.</span><button id="fechar">Fechar o Mural por completo</button></footer>
+<script src="painel.js"></script></body></html>

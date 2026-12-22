@@ -1,0 +1,43 @@
+@font-face{font-family:'Covered By Your Grace';src:url(fontes/covered-by-your-grace-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:500;src:url(fontes/schibsted-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:800;src:url(fontes/schibsted-grotesk-latin-800-normal.woff2) format('woff2')}
+:root{--ink:#22303a;--soft:#51616c;--azul:#2f3192;--am:#ffd53d}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;display:flex;flex-direction:column;overflow:hidden;background:url(parede.webp) #8eaab5;color:var(--ink);font:500 15px/1.45 'Schibsted Grotesk',sans-serif;user-select:none}
+h1,h2,p,dl,dd,figure{margin:0}
+header{display:flex;align-items:center;gap:18px;padding:18px 28px 12px}
+h1{font:400 48px/1 'Covered By Your Grace',cursive}
+#sit{flex:1;font-size:16px}
+main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:28px;padding:6px 28px 0}
+figure{position:relative;background:#fdfdfb;padding:12px 12px 14px;transform:rotate(-.8deg);box-shadow:1px 1px 2px #17202b55,8px 14px 24px #17202b66;margin-top:10px}
+.fita{position:absolute;left:50%;top:-15px;width:120px;height:30px;margin-left:-60px;transform:rotate(-2deg);background:repeating-linear-gradient(115deg,#fff8 0 7px,#fff0 7px 18px),#d9604ce6}
+#vista{aspect-ratio:16/9;background:#8eaab5 url(parede.webp);display:grid;place-items:center;overflow:hidden}
+#foto{width:100%;height:100%;object-fit:cover;display:block;transition:filter .25s}
+[hidden]{display:none!important}
+.off #foto{filter:grayscale(1) brightness(.55)}
+#vazio{padding:20px;text-align:center}
+.acoes{display:flex;gap:10px;margin-top:26px}
+button{font:inherit;color:inherit;min-height:42px;padding:0 16px;border:1.5px solid #22303a40;border-radius:7px;background:#fff;cursor:pointer}
+button:hover{background:#eef2f4}button:active{transform:translateY(1px)}
+button:focus-visible,input:focus-visible+i{outline:3px solid #1d74c9;outline-offset:2px}
+.acoes button{flex:1;min-height:50px;font-size:16px;border-color:#0000;box-shadow:0 1px 3px #17202b55}
+.pri,.pri:hover{background:var(--am);font-weight:800}
+.folha{background:url(papel.webp) #fbfaf6;padding:18px 22px;box-shadow:1px 1px 2px #17202b55,6px 10px 20px #17202b55;display:flex;flex-direction:column;gap:9px;overflow:auto}
+h2{font-weight:800;font-size:16px;color:var(--azul);margin-top:9px}h2:first-child{margin-top:0}
+.lin{display:flex;gap:8px;align-items:center}
+.folha .lin button{flex:1}
+#mons{position:relative;height:74px}
+#mons button{position:absolute;padding:0;min-height:0;border:2px solid #22303a66;border-radius:5px;font-weight:800;font-size:18px;line-height:1}
+#mons button small{display:block;font:500 13px/1.2 'Schibsted Grotesk',sans-serif;margin-top:3px}
+#mons [aria-pressed=true]{background:var(--azul);border-color:var(--azul);color:#fff}
+dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:14px}dt{font-weight:800}dd{color:var(--soft)}
+.av{color:#a32318;font-size:14px}
+.sw{display:flex;align-items:center;gap:12px;cursor:pointer}.sw span{flex:1}
+.sw input{position:absolute;opacity:0;width:0}
+.sw i{flex:none;position:relative;width:50px;height:28px;border-radius:14px;background:#6b7a84;transition:background .15s}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .15s}
+.sw input:checked+i{background:var(--azul)}.sw input:checked+i::after{transform:translateX(22px)}
+header .sw{font-size:17px;font-weight:800}
+footer{display:flex;align-items:center;gap:16px;padding:18px 28px}footer span{flex:1;text-align:center;font-size:14px}
+footer button{background:#ffffffb8;border-color:#0000}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

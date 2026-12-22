@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Mural</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://fotos.example; style-src 'self' 'unsafe-inline'; connect-src 'self'">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<div id="wall"></div>
+<main id="view"><div id="st"></div></main>
+<canvas id="light" aria-hidden="true"></canvas>
+<svg id="cesto" viewBox="0 0 118 126" aria-hidden="true"><path d="M12 26h94l-12 94H24Z" fill="#26313ccc"/><g stroke="#e8eef1" stroke-width="3.5" fill="none" stroke-linecap="round"><path d="M12 26h94M24 120h70M12 26l12 94M106 26L94 120M36 28l28 90M60 28l28 90M84 28l12 60M34 28L20 82M58 28L30 118M82 28L54 118M104 40L78 118"/></g><path d="M34 24q4-20 22-12 12-14 26 4 8 2 4 8Z" fill="#ffd53d"/></svg>
+<div id="bar" class="off"><button id="bn">Novo recado</button><button id="bl">Nova lista</button><button id="bf">Colar foto</button><button id="bx">Lixeira</button><button id="ba">Agenda</button></div>
+<div id="aviso" aria-live="polite" hidden><span></span><button>Desfazer</button></div>
+<div id="menu" hidden></div><div id="mod" role="dialog" aria-label="Modelos de recado" hidden></div><div id="jan" class="jan" role="dialog" aria-modal="true" hidden></div>
+<input type="file" id="fi" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>
+<script src="mural.js"></script></body></html>
