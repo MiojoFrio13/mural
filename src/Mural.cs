@@ -21,7 +21,7 @@ using Microsoft.Web.WebView2.WinForms;
 using Microsoft.Win32;
 
 [assembly: System.Reflection.AssemblyTitle("Mural")]
-[assembly: System.Reflection.AssemblyVersion("1.3.0.0")]
+[assembly: System.Reflection.AssemblyVersion("1.4.0.0")]
 
 static class Win {
     [StructLayout(LayoutKind.Sequential)] public struct RECT { public int L, T, R, B; }
@@ -229,7 +229,7 @@ class Parede : Form {
         MontarIcone();
         captura.Pronto += t => { Acordar(); Falar(new { t = "recado", texto = t }); };
         tAgenda.Tick += (s, e) => { Buscar(); FazerBackup(); };
-        tVigia.Tick += (s, e) => Vigiar();
+        tVigia.Tick += (s, e) => { Receber(); Vigiar(); };
         tTela.Tick += (s, e) => { tTela.Stop(); Posicionar(); };
         SystemEvents.DisplaySettingsChanged += TelaMudou;
         SystemEvents.PowerModeChanged += Energia;
@@ -415,6 +415,17 @@ class Parede : Form {
         if (!paginaPronta || web.CoreWebView2 == null) return;
         // Dormindo, a mensagem espera: só quem precisa da página na hora chama Acordar() antes.
         try { string j = Json().Serialize(m); if (dormindo) pendentes.Add(j); else web.CoreWebView2.PostWebMessageAsJson(j); } catch (Exception e) { Pastas.Erro("falar", e); }
+    }
+    // Recados deixados por outros programas (Tecla Mágica): um .txt cada, em Dados\entrada. Colado, o arquivo sai da fila.
+    void Receber() {
+        if (!paginaPronta || saindo || estadoBloqueado) return;
+        try {
+            string pasta = Path.Combine(Pastas.Dados, "entrada"); if (!Directory.Exists(pasta)) return;
+            foreach (string a in Directory.GetFiles(pasta, "*.txt").OrderBy(x => x)) {
+                string t = File.ReadAllText(a).Trim(); File.Delete(a);   // apaga antes de colar: se falhar, não repete o recado a cada segundo
+                if (t.Length > 0) { Acordar(); Falar(new { t = "recado", texto = t.Length > 600 ? t.Substring(0, 600) : t }); }
+            }
+        } catch (Exception e) { Pastas.Erro("receber", e); }
     }
     static string Campo(Dictionary<string, object> m, string k) { object v; return m.TryGetValue(k, out v) ? v as string : null; }
 

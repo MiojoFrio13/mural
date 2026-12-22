@@ -18,6 +18,8 @@ Um quadro de avisos que mora no lugar do papel de parede do segundo monitor do W
 2. Abra o `Mural.exe`. O painel aparece, e o mural vai para o segundo monitor.
 3. Na folha "hoje", clique em **conectar Google Agenda** e siga os passos.
 
+A [Tecla Mágica](https://github.com/MiojoFrio13/tecla-magica) também cola recados aqui, pela pasta `%LOCALAPPDATA%\Mural\entrada`.
+
 Atalhos: **Ctrl+Alt+N** cria um recado de qualquer lugar; **Ctrl+Alt+M** traz o mural para a frente. O manual completo está no [LEIA-ME.md](LEIA-ME.md).
 
 ## Requisitos

@@ -24,6 +24,9 @@ O painel liga e desliga o mural, mostra como ele está, troca de monitor, cuida 
 - Cópia diária (últimos 30 dias): `Documentos\Backup do Mural`
 - Endereço secreto da agenda: `%LOCALAPPDATA%\Mural\agendas.dat`, criptografado para o seu usuário do Windows
 
+## Receber recados de outros programas
+Cada `.txt` (UTF-8, até 600 letras) que aparecer em `%LOCALAPPDATA%\Mural\entrada` vira um recado e sai da pasta. É assim que a Tecla Mágica cola na parede.
+
 ## Como o sono funciona
 - Dormindo, a página é suspensa e a RAM cai de cerca de 400 para perto de 80 MB em uns 40 s. Com o painel aberto, cai bem menos.
 - Ele confere a cada 250 ms se já pode acordar (acordado, a cada 1 s) e volta em até cerca de 0,25 s.
