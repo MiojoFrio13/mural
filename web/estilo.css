@@ -110,6 +110,7 @@ button{font:inherit;color:inherit}
 .hj p.du{height:80px;white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;padding-left:68px;text-indent:-68px}
 .hj p.du i{text-indent:0}
 .hj p.du.dt{padding-left:96px;text-indent:-96px}
+.hj .duas{display:grid;grid-template-rows:repeat(6,40px);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0 26px}.hj .duas .du{grid-row:span 2}.hj .duas button{justify-self:start}
 .hj p.ok{color:#66748a}
 .hj p.pe{color:var(--red)}
 .hj button{border:0;background:none;color:var(--red);padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}

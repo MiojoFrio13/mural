@@ -14,7 +14,7 @@ O painel liga e desliga o mural, mostra como ele está, troca de monitor, cuida 
 | Escolher o modelo do recado | Novo recado, na barra: 9 modelos e 8 cores. Prazo conta os dias até a data, Hábito marca os dias da semana e zera na segunda. O Ctrl+Alt+N usa o último escolhido |
 | Lista na horizontal | botão direito na lista, ou esticar pela lateral: os itens viram colunas |
 | Trocar a cor ou o modelo | botão direito no papel |
-| Mudar o tamanho | puxar o canto do papel; em recados, listas e no calendário, a lateral muda só a largura. Também: botão direito, ou + e - com o papel selecionado |
+| Mudar o tamanho | puxar o canto do papel; em recados, listas, no calendário e na folha do dia, a lateral muda só a largura. Também: botão direito, ou + e - com o papel selecionado |
 | Jogar fora | arrastar para o cesto ou para fora da parede; Ctrl+Z desfaz |
 | Dorme sozinho | 20 s depois de ficar todo coberto, sem o monitor dele ou com a tela apagada; na hora, se o Windows bloquear |
 | Mudar de mês | setas, roda do mouse no calendário ou clique no nome do mês |
